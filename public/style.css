@@ -1,0 +1,99 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* FULL BACKGROUND IMAGE */
+body {
+    height: 100vh;
+    overflow: hidden;
+    color: white;
+
+    background-image: url('https://images.unsplash.com/photo-1509042239860-f550ce710b93');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 40px;
+    position: absolute;
+    width: 100%;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav a {
+    margin-left: 15px;
+    text-decoration: none;
+    color: white;
+}
+
+/* Hero center */
+.hero {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Dark overlay box */
+.overlay {
+    background: rgba(0,0,0,0.6);
+    padding: 30px 50px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.overlay h1 {
+    font-size: 36px;
+}
+
+.overlay p {
+    margin-top: 10px;
+}
+
+.overlay button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    border: none;
+    background: #ff7043;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+/* Explore Section */
+.explore {
+    position: absolute;
+    bottom: 80px;
+    width: 100%;
+    text-align: center;
+    display: none;
+}
+
+.explore h2 {
+    font-size: 24px;
+}
+
+.explore p {
+    font-size: 14px;
+    color: #ddd;
+}
+
+/* Footer */
+footer {
+    position: absolute;
+    bottom: 10px;
+    width: 100%;
+    text-align: center;
+    font-size: 12px;
+}
